@@ -290,11 +290,11 @@ If given more time, here's what I would add:
 
 ## 📝 License
 
-This project is created for the Maersk internship assignment.
+This project is created for the Maersk  assignment.
 
-## 👤 Author
+## 👤 Amit SR
 
-Created as part of the Maersk AI/ML Internship application process.
+Created as part of the Maersk AI/ML  application process.
 
 ## 🙏 Acknowledgments
 

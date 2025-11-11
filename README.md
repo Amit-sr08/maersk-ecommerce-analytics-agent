@@ -305,5 +305,3 @@ Created as part of the Maersk AI/ML  application process.
 
 ---
 
-**Note**: This is a demonstration project. For production use, additional security, scalability, and error handling measures should be implemented.
-
